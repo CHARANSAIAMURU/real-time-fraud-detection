@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic",
+  "held_out_accuracy": 0.945,
+  "high_risk": {
+    "decision": "review",
+    "score": 0.86823
+  },
+  "low_risk": {
+    "decision": "allow",
+    "score": 0.12385
+  }
+}
